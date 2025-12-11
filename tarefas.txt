@@ -1,0 +1,2 @@
+False,Fazer as compras do mes
+True,Programar para o meu portifolio

@@ -1,0 +1,14 @@
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\bin\Debug\net9.0\To-Do List com Arquivo Local.exe
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\bin\Debug\net9.0\To-Do List com Arquivo Local.deps.json
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\bin\Debug\net9.0\To-Do List com Arquivo Local.runtimeconfig.json
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\bin\Debug\net9.0\To-Do List com Arquivo Local.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\bin\Debug\net9.0\To-Do List com Arquivo Local.pdb
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\obj\Debug\net9.0\To-Do List com Arquivo Local.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\obj\Debug\net9.0\To-Do List com Arquivo Local.AssemblyInfoInputs.cache
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\obj\Debug\net9.0\To-Do List com Arquivo Local.AssemblyInfo.cs
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\obj\Debug\net9.0\To-Do List com Arquivo Local.csproj.CoreCompileInputs.cache
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\obj\Debug\net9.0\To-Do List com Arquivo Local.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\obj\Debug\net9.0\refint\To-Do List com Arquivo Local.dll
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\obj\Debug\net9.0\To-Do List com Arquivo Local.pdb
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\obj\Debug\net9.0\To-Do List com Arquivo Local.genruntimeconfig.cache
+C:\Users\Ricardo\Desktop\Coisas\projetos\C#\To-Do List com Arquivo Local\obj\Debug\net9.0\ref\To-Do List com Arquivo Local.dll
